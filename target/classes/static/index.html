@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon UI Automation Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Amazon UI Automation</p>
+        <h1>Test Execution Dashboard</h1>
+        <p class="lead">Launch test suites, monitor real-time execution logs, and review detailed reports all in one place.</p>
+      </div>
+      <div class="hero-panel">
+        <div class="status-chip" id="statusChip">Ready</div>
+        <div class="metrics">
+          <div>
+            <span class="metric-label">Selected suite</span>
+            <strong id="selectedSuite">Loading...</strong>
+          </div>
+          <div>
+            <span class="metric-label">Duration</span>
+            <strong id="duration">—</strong>
+          </div>
+        </div>
+        <button class="primary" id="runButton">Run tests</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>Test suites</h2>
+          <p>Select a suite to execute.</p>
+        </div>
+        <div id="suiteList" class="suite-list"></div>
+      </article>
+
+      <article class="card output-card">
+        <div class="tabs">
+          <button class="tab-button active" data-tab="logs">
+            <span>📋</span> Execution Logs
+          </button>
+          <button class="tab-button" data-tab="reports">
+            <span>📊</span> Test Reports
+          </button>
+        </div>
+
+        <div id="logs-tab" class="tab-content active">
+          <div class="output-meta" id="outputMeta">No run executed yet.</div>
+          <pre id="output" class="output">Select a suite and click Run tests to see live logs.</pre>
+        </div>
+
+        <div id="reports-tab" class="tab-content">
+          <div class="reports-container" id="reportsContainer">
+            <p class="empty-state">No reports available yet. Run tests to generate reports.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="report-modal" id="reportModal" aria-hidden="true">
+    <div class="report-modal-backdrop" data-close-report-modal></div>
+    <div class="report-modal-panel" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+      <div class="report-modal-header">
+        <div>
+          <p class="report-modal-kicker">Test Report</p>
+          <h2 id="reportModalTitle">Report details</h2>
+        </div>
+        <button class="report-modal-close" type="button" data-close-report-modal>Close</button>
+      </div>
+      <div class="report-modal-meta" id="reportModalMeta"></div>
+      <pre class="report-modal-content" id="reportModalContent"></pre>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

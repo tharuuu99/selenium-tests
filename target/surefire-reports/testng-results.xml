@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T13:11:35 IST" name="Amazon Suite" finished-at="2026-05-07T13:13:59 IST" duration-ms="144195">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T13:11:35 IST" name="UI Tests" finished-at="2026-05-07T13:13:59 IST" duration-ms="144195">
+      <class name="tests.AmazonTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonTests@7a5ceedd]" started-at="2026-05-07T13:11:35 IST" name="setUp" finished-at="2026-05-07T13:11:39 IST" duration-ms="3249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchProductTest()[pri:0, instance:tests.AmazonTests@7a5ceedd]" started-at="2026-05-07T13:11:39 IST" name="searchProductTest" finished-at="2026-05-07T13:11:58 IST" duration-ms="19349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonTests@7a5ceedd]" started-at="2026-05-07T13:11:58 IST" name="tearDown" finished-at="2026-05-07T13:12:12 IST" duration-ms="13949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AmazonTests -->
+      <class name="tests.SearchTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:12:12 IST" name="setUp" finished-at="2026-05-07T13:12:15 IST" duration-ms="3310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="homePageTitleTest()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:12:15 IST" name="homePageTitleTest" finished-at="2026-05-07T13:12:34 IST" duration-ms="18729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:12:34 IST" name="tearDown" finished-at="2026-05-07T13:12:49 IST" duration-ms="15309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:12:49 IST" name="setUp" finished-at="2026-05-07T13:12:52 IST" duration-ms="2997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchProductDataTest(java.lang.String)[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:12:52 IST" name="searchProductDataTest" data-provider="products" finished-at="2026-05-07T13:13:07 IST" duration-ms="14543" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iPhone 15]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:07 IST" name="tearDown" finished-at="2026-05-07T13:13:07 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:07 IST" name="setUp" finished-at="2026-05-07T13:13:10 IST" duration-ms="2801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchProductDataTest(java.lang.String)[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:10 IST" name="searchProductDataTest" data-provider="products" finished-at="2026-05-07T13:13:23 IST" duration-ms="13124" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MacBook Air]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:23 IST" name="tearDown" finished-at="2026-05-07T13:13:23 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:23 IST" name="setUp" finished-at="2026-05-07T13:13:26 IST" duration-ms="2572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchProductDataTest(java.lang.String)[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:26 IST" name="searchProductDataTest" data-provider="products" finished-at="2026-05-07T13:13:44 IST" duration-ms="18483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wireless headphones]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTests@30f842ca]" started-at="2026-05-07T13:13:44 IST" name="tearDown" finished-at="2026-05-07T13:13:59 IST" duration-ms="15477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SearchTests -->
+    </test> <!-- UI Tests -->
+  </suite> <!-- Amazon Suite -->
+</testng-results>
